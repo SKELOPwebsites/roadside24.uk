@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-wheelfit-300: #ff3333;
+    --color-wheelfit-400: #ff4444;
+    --color-wheelfit-500: #ff5555;
+    --color-wheelfit-600: #ff6666;
+    --color-wheelfit-700: #ff7777;
+
+    --color-primary: #127acc;
+
+    /* FONTS (replaces defaultTheme.fontFamily.sans usage) */
+    --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    --font-open-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-montserrat: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+    --font-impact: "Impact", ui-sans-serif, system-ui, sans-serif;
+}
